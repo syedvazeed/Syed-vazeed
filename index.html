@@ -31,6 +31,21 @@ nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--blue)}
 
 .hero{background:var(--navy);color:var(--on-navy);padding:72px 0 80px}
 .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+  .profile-photo{
+  width:280px;
+  height:280px;
+  margin:auto;
+  border-radius:50%;
+  overflow:hidden;
+  border:5px solid var(--teal);
+  box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+.profile-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
 .connect{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-weight:500;font-size:.95rem}
 .connect:hover{background:rgba(255,255,255,.2)}
 .connect::after{content:"\2193";font-size:1.1rem}
